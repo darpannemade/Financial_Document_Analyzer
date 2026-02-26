@@ -1,0 +1,30 @@
+# keep crewai pinned, things break if you bump it
+crewai==0.130.0
+crewai-tools==0.47.1
+
+fastapi==0.110.3
+uvicorn[standard]==0.29.0
+python-multipart==0.0.9
+
+openai==1.30.5
+langchain-core==0.1.52
+langchain-openai==0.1.8
+langchain-community==0.0.38
+
+pypdf==4.2.0
+python-dotenv==1.0.1
+
+pandas==2.2.2
+numpy==1.26.4
+
+# needed for SerperDevTool
+google-search-results==2.4.2
+
+opentelemetry-api==1.25.0
+opentelemetry-sdk==1.25.0
+opentelemetry-exporter-otlp-proto-http==1.25.0
+opentelemetry-instrumentation-fastapi==0.46b0
+
+pydantic==2.7.1
+Jinja2==3.1.4
+pillow==10.3.0
